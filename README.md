@@ -4,12 +4,20 @@
 
 Co-op zombie survival for 2 to 4 players. This is a test build, not an official release yet.
 
-## Playing
+## Installing
 
-1. Download `TalentlessZombieSurvival.zip` from the latest release on the right.
-2. Unzip it anywhere and run `TalentlessZombieSurvival.exe`.
-3. One person hosts and shares the address from the lobby. Everyone else types it under "Join a friend".
+1. Download **[TalentlessZombieSurvival-Setup.exe](https://github.com/dxseo222/talentless-zombie-survival-releases/releases/latest/download/TalentlessZombieSurvival-Setup.exe)** (it's small, it downloads the game itself).
+2. Run it and click **Install**. It puts the game on your PC with a Start menu and desktop shortcut, then you can hit **Play**. No admin rights needed.
+3. Windows might show "Windows protected your PC" because the setup isn't signed. Click **More info**, then **Run anyway**.
 
-The game checks here for new versions when it starts and offers to update itself. Everyone needs to be on the same version to play together.
+The game checks for new versions every time it starts and updates itself, so you only run the setup once.
+To remove it: Windows Settings, Apps, Installed apps, Talentless Zombie Survival, Uninstall. Your stats, skins and settings are kept.
 
-The first time you host, Windows will ask about the firewall. Allow it or friends can't connect.
+Rather not run a setup? Download `TalentlessZombieSurvival.zip` from the latest release, unzip it anywhere and run `TalentlessZombieSurvival.exe`.
+
+## Playing together
+
+1. One person clicks **Host game**. The lobby shows a short join code with a Copy button.
+2. Everyone else types that code under **Join a friend** on the main menu. It works from anywhere, no port forwarding.
+
+Everyone needs to be on the same version to play together. If Windows asks about the firewall, allow it.
